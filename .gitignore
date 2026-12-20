@@ -1,0 +1,13 @@
+node_modules/
+target/
+.mvn/
+.env
+.env.local
+.env.production
+client/dist/
+server/target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
